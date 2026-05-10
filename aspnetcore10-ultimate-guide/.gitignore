@@ -1,0 +1,64 @@
+## .NET / Visual Studio gitignore
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+*.pidb
+*.userprefs
+*.usertasks
+*.cache
+.vs/
+.idea/
+*.swp
+*~
+*.code-workspace
+
+## Build results
+[Dd]ebugPublic/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Oo]ut/
+
+## NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+
+## ASP.NET Core specific
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+**/wwwroot/lib/
+*.pubxml
+*.publishproj
+
+## Test results
+TestResults/
+*.coverage
+*.trx
+coverage.opencover.xml
+*.gcda
+*.gcno
+
+## OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+## Misc
+*.log
+.env
+.env.*
+node_modules/

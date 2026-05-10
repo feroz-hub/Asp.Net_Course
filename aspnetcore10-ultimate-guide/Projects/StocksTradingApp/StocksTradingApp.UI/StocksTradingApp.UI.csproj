@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\StocksTradingApp.Core\StocksTradingApp.Core.csproj" />
+    <ProjectReference Include="..\StocksTradingApp.Infrastructure\StocksTradingApp.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>
